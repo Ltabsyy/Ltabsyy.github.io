@@ -67,7 +67,7 @@ GUI/数学/物理库 **GGCC** [https://github.com/Ltabsyy/GGCC](https://github.c
 |     |     |     |     |
 | --- | --- | --- | --- |
 |[心经](心经.html)|[道德经](道德经.html)|[千字文](千字文.html)|[MC终末之诗](终末之诗.html)|
-|[金刚经](金刚经.html)|
+|[金刚经](金刚经.html)|[共产党宣言](共产党宣言.html)|
 
 ### DeepSeek辅助创作
 
